@@ -1,0 +1,85 @@
+/* 全局重置，去掉默认边距 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Microsoft YaHei", sans-serif;
+}
+
+/* 顶部标题栏 */
+.top-header {
+    background-color: #1a4b8c;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.top-header h1 {
+    font-size: 28px;
+    font-weight: normal;
+}
+
+/* 导航栏 */
+.navbar {
+    background-color: #235fa1;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 12px 0;
+}
+
+.nav-item {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-item:hover, .nav-item.active {
+    text-decoration: underline;
+}
+
+/* 主内容区 */
+.main-content {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.welcome-box h2 {
+    color: #1a4b8c;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.welcome-box p {
+    color: #333;
+    font-size: 16px;
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+.btn {
+    background-color: #1a4b8c;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 4px;
+    font-size: 14px;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #143a6e;
+}
+
+/* 底部版权栏 */
+.footer {
+    background-color: #f0f0f0;
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-size: 14px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
